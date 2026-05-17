@@ -1,0 +1,13 @@
+name: dates_generator
+channels:
+  - pytorch
+  - conda-forge
+  - defaults
+dependencies:
+  - python=3.10
+  - pip
+  - numpy>=1.24
+  - matplotlib>=3.7
+  - pip:
+      - torch>=2.0.0
+      - torchvision
